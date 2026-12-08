@@ -1,1 +1,13 @@
-body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#111;background:#fff}h1{font-size:28px}a{color:#0a7}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;color:#eef2f3;background:#0d1114}
+a{color:#3fd0c0}main{max-width:980px;margin:0 auto;padding:0 20px 40px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;max-width:980px;margin:0 auto;padding:16px 20px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:700;color:#fff;text-decoration:none;font-size:19px}.brand img{border-radius:9px}
+nav a{margin-left:16px;color:#cfd8dc;text-decoration:none}nav a:hover{color:#3fd0c0}
+.hero{display:grid;grid-template-columns:1fr 260px;gap:36px;align-items:center;padding:40px 0}.hero img{width:100%;border-radius:22px}
+h1{font-size:44px;line-height:1.1;margin:0 0 14px}h2{font-size:28px;margin:48px 0 12px}h3{margin:0 0 6px;font-size:19px}
+.lead{font-size:20px;color:#c3cdd1}.btn{display:inline-block;margin:8px 10px 0 0;padding:11px 18px;border-radius:10px;background:#3fd0c0;color:#062421;font-weight:700;text-decoration:none}.btn.alt{background:#1d262b;color:#eef2f3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:#151c20;border:1px solid #243036;border-radius:14px;padding:18px}
+.steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;position:relative;padding:0 0 14px 44px}.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#3fd0c0;color:#062421;font-weight:700;text-align:center;line-height:30px}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.work img{width:100%;border-radius:10px;display:block}
+.doc{max-width:760px}footer{border-top:1px solid #243036;max-width:980px;margin:0 auto;padding:22px 20px;color:#8fa0a7;font-size:15px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.hero img{max-width:220px}h1{font-size:34px}nav a{margin:0 12px 0 0}}
